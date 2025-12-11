@@ -1,0 +1,25 @@
+{
+  "patients": {
+    "101": {
+      "name": "Alice",
+      "diagnosis": "Flu",
+      "medications": "Paracetamol"
+    },
+    "102": {
+      "name": "Bob",
+      "diagnosis": "Diabetes",
+      "medications": "Insulin"
+    },
+    "103": {
+      "name": "Charlie",
+      "diagnosis": "Cold",
+      "medications": "Cetirizine"
+    },
+    "104": {
+      "name": "girish",
+      "diagnosis": "fever",
+      "medications": "Paracetamol"
+    }
+  },
+  "appointments": []
+}

@@ -1,0 +1,12 @@
+SCHEDULE|2025-10-10|10:10|vinod|102|Appointment scheduled for ID 102 on 2025-10-10 at 10:10 with vinod
+CANCEL|2025-10-10|10:10|vinod|102|Appointment canceled for ID 102 on 2025-10-10 at 10:10 with vinod
+BACKUP|||||Backup saved to patients.json
+SCHEDULE|2025-12-12|12:12|vinod|104|Appointment scheduled for ID 104 on 2025-12-12 at 12:12 with vinod
+CANCEL|2025-12-12|12:12|vinod|104|Appointment canceled for ID 104 on 2025-12-12 at 12:12 with vinod
+BACKUP|||||Backup saved to patients.json
+LOAD_BACKUP|||||Data loaded from patients.json
+ROLLBACK|2025-12-12|12:12|vinod|104|Undo canceled appointment
+ROLLBACK|2025-12-12|12:12|vinod|104|Undo scheduled appointment
+ROLLBACK|2025-10-10|10:10|vinod|102|Undo canceled appointment
+SCHEDULE|2025-12-12|10:10|vinod|104|Appointment scheduled for ID 104 on 2025-12-12 at 10:10 with vinod
+CANCEL|2025-12-12|10:10|vinod|104|Appointment canceled for ID 104 on 2025-12-12 at 10:10 with vinod
